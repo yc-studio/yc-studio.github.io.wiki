@@ -22,9 +22,10 @@
 | ------ | ------ | ------ |
 | `name` | `string` | 角色名称 |
 
-### 响应示例
+### 示例
 
 ```json
+https://act-api.bos.ycgame.com/game/channels/de/characters?area=test&account_id=testuser
 {"data":[{"name":"TestUser"}]}
 ```
 
